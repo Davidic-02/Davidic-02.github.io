@@ -57,7 +57,8 @@
   function certCard(c) {
     const links = [];
     if (c.url) links.push(h("a", { href: c.url, target: "_blank", rel: "noopener" }, "Verify credential"));
-    if (c.file) links.push(h("a", { href: c.file, target: "_blank", rel: "noopener" }, "View certificate"));
+    if (c.file) links.push(h("a", { href: c.file, target: "_blank", rel: "noopener" }, c.fileLabel || "View certificate"));
+    (c.extraFiles || []).forEach((x) => links.push(h("a", { href: x.file, target: "_blank", rel: "noopener" }, x.label)));
     const badge = c.status === "completed" ? h("span", { class: "badge" }, "Completed")
       : h("span", { class: "badge wait" }, c.status === "in-progress" ? "In progress" : "Planned");
     const isImg = !!c.image;
@@ -72,7 +73,7 @@
   // ---------- pages ----------
   if (page === "home") {
     const done = S.certifications.filter((c) => c.status === "completed").length;
-    const stats = [[done, "Completed certifications"], [S.publications.filter((p) => p.state === "published").length, "Published paper"],
+    const stats = [[done, "Completed certifications"], [S.publications.filter((p) => p.state === "published").length, "Published papers"],
       [S.peerReview.length, "Peer-review role"], ["4.30", "CGPA out of 5.00"]];
     const art = h("div", {});
     art.innerHTML = `<svg viewBox="0 0 320 300" role="img" aria-label="Network nodes joined to a heartbeat line" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">

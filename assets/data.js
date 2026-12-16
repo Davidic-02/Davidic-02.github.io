@@ -7,6 +7,8 @@
  *   url:    ONLY a link you have personally opened and verified. Leave "" otherwise.
  *   image:  optional preview picture in /certificates (.jpg/.png)
  *   file:   optional certificate PDF in /certificates (leave "" to hide)
+ *   fileLabel:  optional text for the file link (default "View certificate")
+ *   extraFiles: optional extra certificates for the same course: [{ label, file }]
  */
 window.SITE = {
   // Pages shown in the menu. Any page not listed redirects to the first one.
@@ -78,14 +80,14 @@ window.SITE = {
       title: "How to Identify Research Gaps",
       org: "Elsevier Researcher Academy",
       category: "Research Methods, Data and AI Practice",
-      type: "Course certificate",
+      type: "Module certificate",
       status: "completed", date: "2026-09-01", url: "", file: "certificates/elsevier-identify-research-gaps.pdf", image: "certificates/elsevier-identify-research-gaps.jpg",
     },
     {
       title: "Ethical AI in Research",
       org: "Elsevier Researcher Academy",
       category: "Research Methods, Data and AI Practice",
-      type: "Course certificate",
+      type: "Module certificate",
       status: "completed", date: "2026-09-01", url: "", file: "certificates/elsevier-ethical-ai-in-research.pdf", image: "certificates/elsevier-ethical-ai-in-research.jpg",
     },
     {
@@ -94,12 +96,14 @@ window.SITE = {
       category: "Healthcare AI, Clinical Data and Research",
       type: "Certificate of participation and MLA continuing-education certificate (2.5 MLA CE credits)",
       status: "completed", date: "2026-09-23", url: "", file: "certificates/mla-health-data-standards.pdf", image: "certificates/mla-health-data-standards.jpg",
+      fileLabel: "View MLA certificate",
+      extraFiles: [{ label: "View NNLM certificate", file: "certificates/nnlm-health-data-standards.pdf" }],
     },
     {
       title: "Good Practices for Clinical Trial Design and Implementation",
       org: "WHO Academy",
       category: "Healthcare AI, Clinical Data and Research",
-      type: "Course certificate",
+      type: "Confirmation of participation",
       status: "completed", date: "2026-10-10", url: "", file: "certificates/who-clinical-trial-design.pdf", image: "certificates/who-clinical-trial-design.jpg",
     },
     {
@@ -177,8 +181,31 @@ window.SITE = {
       org: "Elsevier Reviewer Hub",
       category: "Research Service and Peer Review",
       type: "Reviewer recognition",
-      note: "Awarded for a completed peer review for Biomedical Signal Processing and Control.",
-      status: "completed", date: "2026-09-22", url: "", file: "certificates/bspc-recognised-reviewer.pdf", image: "certificates/bspc-recognised-reviewer.jpg",
+      note: "Awarded for 2 reviews for Biomedical Signal Processing and Control, September to November 2026.",
+      status: "completed", date: "2026-11", url: "", file: "certificates/bspc-recognised-reviewer.pdf", image: "certificates/bspc-recognised-reviewer.jpg",
+    },
+    {
+      title: "Introduction to Agents",
+      org: "Mercor",
+      category: "Additional Professional Development",
+      type: "Course certificate",
+      note: "Course on AI agent evaluation.",
+      status: "completed", date: "2026-10-29", url: "https://work.mercor.com/learn/verify/MRC-2026-RH8ZXA7Q", file: "certificates/mercor-introduction-to-agents.png", image: "certificates/mercor-introduction-to-agents.jpg",
+    },
+    {
+      title: "Introduction to Computational Thinking",
+      org: "OpenLearn, The Open University",
+      category: "Additional Professional Development",
+      type: "Statement of participation (12-hour course)",
+      status: "completed", date: "2026-10-22", url: "", file: "certificates/openlearn-computational-thinking.pdf", image: "certificates/openlearn-computational-thinking.jpg",
+    },
+    {
+      title: "AI Interview Certificate",
+      org: "micro1",
+      category: "Additional Professional Development",
+      type: "Interview recognition",
+      note: "Awarded for performance in micro1's AI interview.",
+      status: "completed", date: "2026-10-24", url: "", file: "certificates/micro1-ai-interview.jpg", image: "certificates/micro1-ai-interview.jpg",
     },
     // ---- Ongoing learning (shown separately, never as completed) ----
     {
@@ -199,6 +226,14 @@ window.SITE = {
 
   research: [
     {
+      title: "A Modality-Decoupled Framework for Childhood Asthma Detection: Evaluation of Fusion, Referral, Conflict Flagging and Explanation Faithfulness",
+      status: "Published, 28 November 2026",
+      summary:
+        "Co-authored with R. S. Akinbo. Evaluates separate symptom, lung-function and respiratory-sound models for childhood asthma, with referral, conflict flagging and explanation tests. Combining symptom and lung-function data gave only a small improvement; full three-modality fusion and clinical utility were not demonstrated.",
+      tags: ["Multimodal AI", "Explainability", "Paediatrics"],
+      links: [{ label: "Read the article", url: "https://faith.futuretechsci.org/index.php/FAITH/article/view/462" }, { label: "DOI", url: "https://doi.org/10.62411/faith.3048-3719-462" }],
+    },
+    {
       title: "When Benchmarks Do Not Travel: External Validation of Maternal Risk Prediction Models in Nigeria",
       status: "Published, 18 October 2026",
       summary:
@@ -212,14 +247,6 @@ window.SITE = {
       summary:
         "An explainable machine-learning triage system integrated into a mobile application for primary health centres.",
       tags: ["Clinical decision support", "Explainable AI", "Maternal health"],
-      links: [],
-    },
-    {
-      title: "A Multi-Agent Multimodal Framework for Childhood Asthma Detection with Cross-Modal Explanation Fusion",
-      status: "Under peer review",
-      summary:
-        "Co-authored with R. S. Akinbo. Multimodal healthcare AI with model evaluation and explanation assessment.",
-      tags: ["Multimodal AI", "Explainability", "Paediatrics"],
       links: [],
     },
     {
@@ -252,17 +279,17 @@ window.SITE = {
   publications: [
     {
       state: "published",
+      title: "A Modality-Decoupled Framework for Childhood Asthma Detection: Evaluation of Fusion, Referral, Conflict Flagging and Explanation Faithfulness",
+      venue: "Journal of Future Artificial Intelligence and Technologies (FAITH), vol. 3, no. 3, pp. 602-628. Co-author with R. S. Akinbo.",
+      note: "Published 28 November 2026. DOI: 10.62411/faith.3048-3719-462",
+      url: "https://doi.org/10.62411/faith.3048-3719-462",
+    },
+    {
+      state: "published",
       title: "When Benchmarks Do Not Travel: External Validation of Maternal Risk Prediction Models in Nigeria",
       venue: "Journal of Future Artificial Intelligence and Technologies (FAITH). Co-author with R. S. Akinbo.",
       note: "Published 18 October 2026. DOI: 10.62411/faith.3048-3719-448",
       url: "https://doi.org/10.62411/faith.3048-3719-448",
-    },
-    {
-      state: "review",
-      title: "A Multi-Agent Multimodal Framework for Childhood Asthma Detection with Cross-Modal Explanation Fusion",
-      venue: "Under peer review (submitted 2026). Co-author with R. S. Akinbo.",
-      note: "",
-      url: "",
     },
     {
       state: "review",
@@ -291,7 +318,7 @@ window.SITE = {
     {
       title: "Invited reviewer, Biomedical Signal Processing and Control",
       org: "Elsevier",
-      note: "September 2026. Recognised Reviewer Certificate awarded for one completed review.",
+      note: "September to November 2026. Recognised Reviewer Certificate awarded for two reviews.",
     },
   ],
 
