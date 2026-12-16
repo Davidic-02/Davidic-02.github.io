@@ -56,6 +56,13 @@ window.SITE = {
 
   certifications: [
     {
+      title: "AI in Healthcare Specialization",
+      org: "Stanford Online / Coursera",
+      category: "Healthcare AI, Clinical Data and Research",
+      type: "Specialization certificate (5 courses)",
+      status: "completed", date: "2026-12-10", url: "https://www.coursera.org/account/accomplishments/specialization/D90PX6J54CD9", file: "certificates/stanford-ai-healthcare-specialization.pdf", image: "certificates/stanford-ai-healthcare-specialization.jpg",
+    },
+    {
       title: "Introduction to Healthcare",
       org: "Stanford Online / Coursera",
       category: "Healthcare AI, Clinical Data and Research",
@@ -70,11 +77,25 @@ window.SITE = {
       status: "completed", date: "2026-10-17", url: "https://www.coursera.org/account/accomplishments/verify/ENY7Q03EHM54", file: "certificates/stanford-intro-clinical-data.pdf", image: "certificates/stanford-intro-clinical-data.jpg",
     },
     {
-      title: "AI in Healthcare Specialization",
+      title: "Fundamentals of Machine Learning for Healthcare",
       org: "Stanford Online / Coursera",
       category: "Healthcare AI, Clinical Data and Research",
-      type: "Specialization certificate",
-      status: "in-progress", date: "", url: "", file: "", image: "",
+      type: "Course certificate",
+      status: "completed", date: "2026-10-26", url: "https://www.coursera.org/account/accomplishments/verify/CPMU1IV91FLE", file: "certificates/stanford-ml-for-healthcare.pdf", image: "certificates/stanford-ml-for-healthcare.jpg",
+    },
+    {
+      title: "Evaluations of AI Applications in Healthcare",
+      org: "Stanford Online / Coursera",
+      category: "Healthcare AI, Clinical Data and Research",
+      type: "Course certificate",
+      status: "completed", date: "2026-11-01", url: "https://www.coursera.org/account/accomplishments/verify/S9L763F543XM", file: "certificates/stanford-evaluations-ai-healthcare.pdf", image: "certificates/stanford-evaluations-ai-healthcare.jpg",
+    },
+    {
+      title: "AI in Healthcare Capstone",
+      org: "Stanford Online / Coursera",
+      category: "Healthcare AI, Clinical Data and Research",
+      type: "Course certificate",
+      status: "completed", date: "2026-12-10", url: "https://www.coursera.org/account/accomplishments/verify/OOLTA43K2WSJ", file: "certificates/stanford-ai-healthcare-capstone.pdf", image: "certificates/stanford-ai-healthcare-capstone.jpg",
     },
     {
       title: "How to Identify Research Gaps",
@@ -208,13 +229,6 @@ window.SITE = {
       status: "completed", date: "2026-10-24", url: "", file: "certificates/micro1-ai-interview.jpg", image: "certificates/micro1-ai-interview.jpg",
     },
     // ---- Ongoing learning (shown separately, never as completed) ----
-    {
-      title: "Evaluations of AI Applications in Healthcare",
-      org: "Stanford Online / Coursera",
-      category: "Healthcare AI, Clinical Data and Research",
-      type: "Course",
-      status: "in-progress", date: "", url: "", file: "", image: "",
-    },
     {
       title: "Elements of AI: Introduction to AI",
       org: "University of Helsinki / MinnaLearn",
